@@ -18,5 +18,5 @@ Ben Iğdır Üniversitesi mezunu bir Bilgisayar Mühendisiyim. Mobil uygulama ge
 ## 🌐 Benimle İletişime Geçin
 Projelerimin detaylarına ve canlı demolarına göz atmak isterseniz portfolyomu ziyaret edebilirsiniz:
 
-- 🌍 **Portfolyo Sitem:** [yusufdartan.netlify.app](https://yusufdartan.netlify.app/)
+- 🌍 **Portfolyo Sitem:** [yusufdartan.vercel.app](https://yusufdartan.vercel.app/)
 - ✉️ **E-posta:** yusufdartan0701@gmail.com
